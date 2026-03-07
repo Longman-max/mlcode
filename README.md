@@ -75,6 +75,14 @@ This project demonstrates the use of the industry-standard `scikit-learn` librar
 
 ---
 
+**Document Classification with Naive Bayes (Multi-Class Classification)**
+
+Applying Naive Bayes to the 20 Newsgroups dataset for multi-class document classification. With ~7,000 documents across 4 categories (atheism, Christianity, graphics, medicine), we demonstrate how to transform raw text into TF-IDF features and train a Multinomial Naive Bayes classifier. The project includes comprehensive evaluation metrics, confusion matrix visualization, feature importance analysis, and real-world inference on custom documents. Naive Bayes proves highly efficient for high-dimensional sparse text data.
+
+- [See code](src/classification/document_classification.ipynb)
+
+---
+
 Ongoing...
 
 **License**
